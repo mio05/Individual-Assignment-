@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Me | Aiman Daniel</title>
+    <link rel="stylesheet" href="CSS/style_about_me.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="Video/background.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay">
+        <a href="index.html" class="back-home">
+            <i class="ri-home-4-line"></i> Home
+        </a>
+
+        <div class="about-card">
+            <div class="about-left">
+                <img src="images/mio_latest.png" id="kucing" alt="Aiman Daniel">
+                <div class="btn-group">
+                    <button onclick="mypicture(1)">Family 1</button>
+                    <button onclick="mypicture(0)">Family 2</button>
+                </div>
+            </div>
+
+            <div class="about-right">
+                <h1>About Me</h1>
+                <p class="tagline">Aiman Daniel Bin Mohd Syazwan</p>
+                <p>Assalamualaikum and good day to all people. I am a passionate university student that majoring in Diploma of Information management .</p>
+                
+                <div class="info-list">
+                    <span><i class="ri-map-pin-2-line"></i> Malaysia</span>
+                    <span><i class="ri-mail-send-line"></i> m.syazwandaniel05@gmail.com</span>
+                    <span><i class="ri-user-fill"></i>21 Years Old</span>
+                    <span><i class="ri-home-4-line"></i>Pt 200 Kampung Chekok Pulai Chondong, Kelantan</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function mypicture(a) {
+            var pict;
+            if (a == 1) {
+                pict = "images/family_old.jpeg";
+            } else {
+                pict = "images/family_latest.jpeg";
+            }
+            document.getElementById('kucing').src = pict;
+        }
+    </script>
+</body>
+</html>

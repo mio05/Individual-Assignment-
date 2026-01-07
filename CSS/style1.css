@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#background-video {
+
+    position: fixed;
+    right: 0;
+    left: 0;
+    z-index: -1;
+    object-fit: cover;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+body{
+
+    /* FALLBACK: Keep this in case the video fails */
+    background-image:url('../images/bandar_1.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: 'segoe UI', sans-serif;
+
+}
+
+.overlay {
+
+    background-color: rgba(0, 0, 0, .65);
+    width: 100%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+
+}
+
+.Main img {
+
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border-radius: 4px solid white;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+
+
+    text-align: center;
+    font-size: 4rem;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+
+.tagline {
+
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.description{
+
+    color: white;
+    margin-bottom: 35px;
+    font-size: 0.9rem;
+
+}
+
+.menu {
+
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu_link {
+
+    text-decoration: none;
+    color: white;
+    border-radius: 50px;
+    padding: 12px 25px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.2s ease;
+
+}
+
+.menu_link:hover{
+
+    background: white;
+    color: black;
+    transform: translate(-5px);
+}
+
+.music {
+
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+audio {
+
+    width: 300px;
+    height: 40x;
+    border-radius: 50px;
+    filter: invert(100%) opacity(0.8);
+
+
+}
+
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.social-icon {
+    text-decoration: none;
+    color: white;
+    font-size: 1.8rem; 
+    opacity: 0.8;
+}
+
+.social-icon:hover {
+    color: #38bdf8; /* Changes to a nice blue on hover */
+    transform: scale(1.2); /* Makes the logo grow slightly */
+    opacity: 1;
+}
+
+
+
